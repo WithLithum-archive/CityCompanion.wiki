@@ -1,4 +1,4 @@
-A weapon store definitions file indicates what weapon will be selled, what are their prices, and how many ammo can be selled at once, and whether you can buy more ammos after you purchased the weapon itself. It is located at `scripts\CityCompanion\weaponshop_entires.json` in your game directory.
+A weapon store definitions file indicates what weapon will be selled, what are their prices, and how many ammo can be selled at once, and whether you can buy more ammos after you purchased the weapon itself. It is located at `scripts\CityCompanion\weaponshop_entries.json` in your game directory.
 
 ## Weapon Defintions
 
@@ -53,5 +53,3 @@ Here is a working copy of `weaponshop_entries.json` used for development:
     }
 }
 ```
-
-
